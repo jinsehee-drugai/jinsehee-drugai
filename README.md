@@ -1,16 +1,13 @@
-## Hi there 👋
+# 안녕하세요, 진세희입니다 🧬
 
-<!--
-**jinsehee-drugai/jinsehee-drugai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+덕성여자대학교 AI 신약학과 재학 중이며, AI와 신약개발을 결합한 프로젝트를 하고 있습니다.
 
-Here are some ideas to get you started:
+## 🧑 개인 프로젝트
+- (농약scoring, DILI 모델, SABLE 링크는 repo 생성 후 여기에 추가 예정)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👥 팀 프로젝트
+- (CURE 링크는 팀원 동의 후 여기에 추가 예정)
+
+## 📚 진행 타임라인
+- 2학년 1학기: 농약유사성 점수함수, 간독성(DILI) 예측 모델
+- 2학년 여름방학: SABLE(AI 신약개발 경진대회), CURE(팀 프로젝트)
